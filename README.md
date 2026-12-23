@@ -20,7 +20,6 @@ The YOLO11n architecture was used to investigate baseline detection performance,
 
 - `VisDrone_Training.ipynb` – Main implementation notebook.
 - `requirements.txt` – Python dependencies.
-- `report/` – Final project report.
 - `outputs/experiments/` – Model checkpoints, training histories and diagnostic plots.
 - `outputs/comparisons/` – Combined experiment results and comparison graphs.
 - `outputs/inference/` – Example detection output.
